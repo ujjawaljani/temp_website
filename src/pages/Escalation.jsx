@@ -29,7 +29,7 @@ const levels = [
     level: 'L3',
     title: 'Escalation',
     email: 'nodalofficer@1pay.in',
-    phone: '998',
+    phone: '9987845836',
     body: [
       'Once a case escalates to the Nodal Officer, they generally resolve or give a final decision within 10 to 15 business days from the date on which the matter was escalated.',
       'Any complaints or concerns with regards to content of this Website or comment or breach of these Terms of Use or any intellectual property of any User, instances of customer grievances, regulatory queries and clarifications shall be communicated to the Grievance cum Nodal Officer.',

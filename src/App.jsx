@@ -8,6 +8,10 @@ import Contact from './pages/Contact.jsx';
 import PaymentAggregator from './pages/PaymentAggregator.jsx';
 import Netc from './pages/Netc.jsx';
 import Escalation from './pages/Escalation.jsx';
+import Terms from './pages/Terms.jsx';
+import Privacy from './pages/Privacy.jsx';
+import Refund from './pages/Refund.jsx';
+import MerchantOnboarding from './pages/MerchantOnboarding.jsx';
 
 // Scroll to top on route change, or to the #anchor when one is present.
 function ScrollManager() {
@@ -38,6 +42,10 @@ export default function App() {
           <Route path="/pa-pg" element={<PaymentAggregator />} />
           <Route path="/netc-switch" element={<Netc />} />
           <Route path="/escalation-matrix" element={<Escalation />} />
+          <Route path="/terms-conditions" element={<Terms />} />
+          <Route path="/privacy-policy" element={<Privacy />} />
+          <Route path="/refund-policy" element={<Refund />} />
+          <Route path="/pa-merchant-onboarding-policye" element={<MerchantOnboarding />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

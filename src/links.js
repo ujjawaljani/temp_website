@@ -8,6 +8,10 @@ export const ROUTES = {
   paymentAggregator: '/pa-pg',
   netc: '/netc-switch',
   escalation: '/escalation-matrix',
+  terms: '/terms-conditions',
+  privacy: '/privacy-policy',
+  refund: '/refund-policy',
+  merchantOnboarding: '/pa-merchant-onboarding-policye',
 };
 
 export const EXTERNAL = {

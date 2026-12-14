@@ -124,14 +124,14 @@ main { overflow-x: clip; }
 .footer__cols { display: flex; }
 .footer__cols > div { width: 222px; }
 .footer h4 { font-size: 20px; line-height: 32px; font-weight: 500; }
-.footer ul { margin-top: 12px; }
+.footer ul { margin-top: 10px; }
 .footer li { font-size: 14px; line-height: 22.4px; margin-bottom: 10px; }
 .footer li a:hover { text-decoration: underline; }
-.footer__muted { color: var(--grey-bg); cursor: default; }
 .footer__brand { width: 240px; display: flex; flex-direction: column; align-items: center; padding-top: 21px; }
 .footer__cin { margin-top: 30px; font-size: 14px; line-height: 22.4px; color: var(--grey-bg); }
 .footer__social { margin-top: 30px; display: flex; gap: 20px; }
 .footer__pci { margin-top: 20px; }
+.footer__intercert { margin-top: 21px; }
 .footer__bottom { height: 91px; display: flex; align-items: center; padding-bottom: 2px; }
 .footer__bottom .line { flex: 1; height: 1px; background: rgba(255, 255, 255, 0.6); }
 .footer__bottom p { margin: 0 10px; font-size: 12px; line-height: 19.2px; white-space: nowrap; }
@@ -274,6 +274,33 @@ main { overflow-x: clip; }
 .netc-cta h1 { color: #fff; }
 .netc-cta p { margin: 20px auto 0; width: 370px; max-width: 100%; font-size: 14px; line-height: 22.4px; }
 .netc-cta .btn { margin-top: 20px; }
+
+/* ═════════════ LEGAL / POLICY PAGES ═════════════ */
+@font-face { font-family: 'Inter Framer'; font-weight: 400; font-style: normal; font-display: swap; src: url('/fonts/inter-framer-400.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Framer'; font-weight: 500; font-style: normal; font-display: swap; src: url('/fonts/inter-framer-500.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Framer'; font-weight: 700; font-style: normal; font-display: swap; src: url('/fonts/inter-framer-700.woff2') format('woff2'); }
+.legal { font-family: 'Inter Framer', 'Inter', system-ui, sans-serif; padding: 20px 0 19px; min-height: calc(100vh - 121px); font-feature-settings: 'blwf', 'cv03', 'cv04', 'cv09', 'cv11'; }
+.legal--tight { padding-top: 30px; }
+.legal--annex { padding-bottom: 49px; }
+.legal h1 { font-size: 38px; line-height: 41.8px; font-weight: 700; letter-spacing: -0.04em; text-align: center; color: #4d4d4d; }
+.legal__body { margin-top: 20px; font-size: 12px; line-height: 19.2px; letter-spacing: -0.02em; color: #666; overflow-wrap: anywhere; }
+.legal__body > :first-child { margin-top: 0; }
+.legal__body p, .legal__body ol, .legal__body ul { margin: 20px 0 0; }
+.legal__body .blank { min-height: 19.2px; }
+.legal__body strong { font-weight: 700; }
+.legal__body a { color: inherit; text-decoration: underline; }
+/* Markers are drawn by hand so they sit flush left, as on the source site. */
+.legal__body ol, .legal__body ul { list-style: none; padding-left: 15.14px; }
+.legal__body li { position: relative; }
+.legal__body li::before { position: absolute; left: -15.14px; content: counter(list-item, var(--lst, decimal)) '.'; }
+.legal__body ul li::before { content: '\2022'; }
+.legal__body ol.wide { padding-left: 22.71px; }
+.legal__body ol.wide > li::before { left: -22.71px; }
+.legal__body ol.nested { padding-left: 30.28px; margin-top: 0; }
+.legal__body ol.nested > li::before { left: -30.28px; }
+.legal__body li > p:first-child { margin-top: 0; }
+.legal__annex { margin-top: 20px; }
+.legal__annex img { display: block; width: 540px; max-width: 100%; height: auto; }
 
 /* ═════════════ Responsive fallbacks ═════════════
    The source design is a fixed 1200px desktop layout; these rules keep it

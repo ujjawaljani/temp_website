@@ -10,12 +10,11 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link to={ROUTES.about}>About Us</Link></li>
-              {/* The source site has no destination for these two entries. */}
-              <li><span className="footer__muted">Terms &amp; Conditions</span></li>
-              <li><span className="footer__muted">Privacy Policy</span></li>
+              <li><Link to={ROUTES.terms}>Terms &amp; Conditions</Link></li>
+              <li><Link to={ROUTES.privacy}>Privacy Policy</Link></li>
               <li><Link to={ROUTES.escalation}>Grievance Redressal</Link></li>
-              <li><Link to={ROUTES.escalation}>Merchant Onboarding Policy</Link></li>
-              <li><Link to={ROUTES.escalation}>Refund Policy</Link></li>
+              <li><Link to={ROUTES.merchantOnboarding}>Merchant Onboarding Policy</Link></li>
+              <li><Link to={ROUTES.refund}>Refund Policy</Link></li>
               <li><Link to={ROUTES.contact}>Contact Us</Link></li>
             </ul>
           </div>
@@ -41,6 +40,7 @@ export default function Footer() {
           <a href={EXTERNAL.pciSeal} target="_blank" rel="noopener noreferrer" aria-label="PCI DSS certified">
             <img className="footer__pci" src="/images/pci-dss.png" alt="PCI DSS Certified by Panacea InfoSec" width="149" height="65" />
           </a>
+          <img className="footer__intercert" src="/images/intercert.png" alt="InterCert registered" width="94" height="88" />
         </div>
       </div>
       <div className="footer__bottom">
